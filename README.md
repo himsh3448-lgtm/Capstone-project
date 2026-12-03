@@ -1,6 +1,7 @@
+<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/962f5e42-c80a-44f6-9d7a-0136dbbd4266" />
+
 <img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/cc389679-d856-4700-a3ff-ce3e046709dc" />
 
-file:///C:/Users/Admin/Pictures/Camera%20Roll/HTML%20PROJECT/capstone-student-name-lab5/images/bali.svg
 # Kestrel Journeys – Travel Agency Website
 
 **Course:** Web Dev I · Lab Assignment 5 (Capstone – Responsive Website Project)
