@@ -1,6 +1,6 @@
-<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/962f5e42-c80a-44f6-9d7a-0136dbbd4266" />
+<img width="565" height="353" alt="image" src="https://github.com/user-attachments/assets/ca3c5b98-8565-4109-9386-93ae55a5e919" />
 
-<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/cc389679-d856-4700-a3ff-ce3e046709dc" />
+<img width="554" height="361" alt="image" src="https://github.com/user-attachments/assets/6441da6f-f2b7-400c-8273-fc6ca573c40f" />
 
 # Kestrel Journeys – Travel Agency Website
 
